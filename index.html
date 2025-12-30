@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quote Generator</title>
+
+
+    <!-- Browser tab icon -->
+    <link rel="icon" type="image/png" href="https://www.google.com/s2/favicons?domain=x.com">
+
+    <!-- Font Awesome icons (quote & Twitter icons) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Main wrapper for the quote generator -->
+    <div class="quote-container" id="container">
+
+        <!-- QUOTE TEXT -->
+
+        <!-- Displays the quote icon and text -->
+        <div class="quote-text" id="quote-text">
+            <!-- Decorative quote icon -->
+            <i class="fas fa-quote-left" aria-hidden="true"></i>
+            <!-- Quote text populated by JavaScript -->
+            <span id="quote"></span>
+        </div>
+
+
+        <!-- AUTHOR -->
+
+        <!-- Displays the quote author -->
+        <div class="quote-author" id="quote-author">
+            <!-- Author name populated by JavaScript -->
+            <span id="author"></span>
+        </div>
+
+
+        <!-- ACTION BUTTONS-->
+
+        <!-- Container for interactive buttons -->
+        <div class="button-container">
+
+            <!-- Share quote on Twitter (X) -->
+            <button
+                class="twitter-button"
+                id="twitter"
+                title="Tweet this quote"
+                aria-label="Share quote on Twitter"
+            >
+                <i class="fab fa-twitter" aria-hidden="true"></i>
+            </button>
+
+            <!-- Generate a new random quote -->
+            <button
+                class="new-quote"
+                id="new-quote"
+                aria-label="Generate new quote"
+            >
+                New Quote
+            </button>
+        </div>
+    </div>
+
+    <!--Loader-->
+    <div class="loader" id="loader">
+
+    </div>
+
+
+    <!-- SCRIPTS -->
+
+    <script src="script.js"></script>
+</body>
+</html>
+
